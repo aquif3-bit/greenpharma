@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Catalogue | Green Pharma &amp; Surgicals · Ranchi</title>
+  <meta name="description" content="Searchable institutional pharmaceutical and surgical product catalogue of Green Pharma &amp; Surgicals (Est. 1985), Ranchi. Download the complete clean product list as PDF." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+Devanagari:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="catalog-page-body">
+  <!-- Consistent Single-Tab Top Header -->
+  <header class="site-header" id="siteHeader">
+    <a href="index.html#hero-stage" class="brand-lockup" aria-label="Green Pharma &amp; Surgicals Home">
+      <img src="assets/hero-emblem.png" alt="Green Pharma &amp; Surgicals logo" class="brand-mark-img" width="46" height="46" />
+      <div class="brand-text">
+        <span class="brand-name">GREEN PHARMA &amp; SURGICALS</span>
+        <span class="brand-sub">EST. 1985 · RANCHI · WHOLESALE &amp; SURGICAL HOUSE</span>
+      </div>
+    </a>
+
+    <nav class="header-nav" aria-label="Primary navigation">
+      <a href="index.html#hero-stage" data-i18n="catNavHome">Home</a>
+      <a href="index.html#divisions-stage" data-i18n="catNavDivisions">Divisions</a>
+      <a href="index.html#jharkhand-footprint" data-i18n="catNavMap">Map</a>
+      <a href="catalog.html" class="nav-active-tab" data-i18n="navCatalogue">Catalogue</a>
+      <a href="https://wa.me/918789784560?text=Hello%20Green%20Pharma%20%26%20Surgicals%2C%20I%20would%20like%20to%20place%20an%20order%20from%20your%20product%20catalogue." target="_blank" rel="noopener noreferrer" class="nav-cta" data-i18n="navWa">WhatsApp</a>
+    </nav>
+
+    <div class="header-right-controls">
+      <div class="lang-toggle" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="hi">HI</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html#hero-stage">Back to Homepage</a>
+    <a href="catalog.html">Product Catalogue Directory</a>
+    <a href="assets/Green-Pharma-Surgicals-Catalogue.pdf" download="Green-Pharma-Surgicals-Catalogue.pdf" class="btn-outline full-width">Download Catalogue (PDF)</a>
+    <a href="https://wa.me/918789784560?text=Hello%20Green%20Pharma%20%26%20Surgicals%2C%20I%20would%20like%20to%20enquire%20about%20products%20from%20your%20catalogue." target="_blank" rel="noopener noreferrer" class="btn-primary full-width">Order on WhatsApp (+91 87897 84560)</a>
+  </div>
+
+  <main class="catalog-main">
+    <!-- Brief Company Overview & Top Download Control -->
+    <section class="catalog-overview-band">
+      <div class="blueprint-grid" aria-hidden="true"></div>
+      <div class="container catalog-overview-grid">
+        <div>
+          <span class="eyebrow-tag" data-i18n="catEyebrow">EST. 1985 · 41 YEARS OF TRUST · RANCHI</span>
+          <h1 class="catalog-page-title" data-i18n="catTitle">PRODUCT CATALOGUE</h1>
+          <p class="catalog-overview-copy" data-i18n="catOverview">
+            Green Pharma &amp; Surgicals is Ranchi's trusted wholesale pharmaceutical stockist and surgical distributor since 1985. Browse our verified active product names below or download the complete clean directory as PDF.
+          </p>
+          <div class="catalog-contact-strip">
+            <span><strong>Address:</strong> 1st Floor, Ayesha Tower, Shop No. 105, Beside Dr. Fatehullah Masjid, Main Road, Ranchi – 834001</span>
+            <span><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/918789784560" target="_blank" rel="noopener noreferrer">+91 87897 84560</a></span>
+            <span><strong>Email:</strong> <a href="mailto:greenpharmaranchi@gmail.com">greenpharmaranchi@gmail.com</a></span>
+          </div>
+        </div>
+
+        <div class="catalog-top-actions">
+          <a href="assets/Green-Pharma-Surgicals-Catalogue.pdf" download="Green-Pharma-Surgicals-Catalogue.pdf" class="btn-primary catalog-pdf-btn" id="catalogPdfDownloadBtn" data-i18n="catDownloadPdf">
+            Download Full Catalogue (PDF)
+          </a>
+          <a href="https://wa.me/918789784560?text=Hello%20Green%20Pharma%20%26%20Surgicals%2C%20please%20share%20wholesale%20availability%20for%20products%20in%20your%20catalogue." target="_blank" rel="noopener noreferrer" class="btn-outline catalog-wa-btn" data-i18n="catEnquireWa">
+            Enquire on WhatsApp
+          </a>
+          <div class="catalog-total-pill" id="catalogCountBadge">Loading catalogue...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Search + A-Z Filter Bar -->
+    <section class="catalog-controls-band" aria-label="Search and filter product catalogue">
+      <div class="container">
+        <div class="catalog-search-row">
+          <label for="catalogSearchInput" class="sr-only">Search products by name</label>
+          <div class="catalog-search-input-wrap">
+            <svg class="catalog-search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+              <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <input
+              type="text"
+              id="catalogSearchInput"
+              class="catalog-search-input"
+              placeholder="Search product name (e.g. DOLO, TELMA, CLAVAM, KNEE CAP, FOLEY, SYRINGE)..."
+              autocomplete="off"
+            />
+            <button type="button" id="catalogClearBtn" class="catalog-clear-btn" hidden aria-label="Clear search">&times;</button>
+          </div>
+          <div class="catalog-sort-wrap">
+            <label for="catalogSortSelect" class="catalog-sort-label">Sort:</label>
+            <select id="catalogSortSelect" class="catalog-sort-select" aria-label="Sort products">
+              <option value="az">Name: A &rarr; Z</option>
+              <option value="za">Name: Z &rarr; A</option>
+              <option value="short">Shortest Name First</option>
+              <option value="long">Longest Name First</option>
+            </select>
+          </div>
+          <div class="catalog-result-meta" id="catalogResultMeta" aria-live="polite">Preparing list...</div>
+        </div>
+
+        <div class="catalog-alpha-bar" id="catalogAlphaBar" role="tablist" aria-label="Filter products by starting letter"></div>
+      </div>
+    </section>
+
+    <!-- Pure Product Name Catalogue Listing (Serial No. + Product Name ONLY) -->
+    <section class="catalog-directory-band" aria-label="Clean product directory">
+      <div class="container">
+        <div class="catalog-table-shell">
+          <div class="catalog-split-columns" id="catalogDirectoryGrid"></div>
+          <div class="catalog-empty-state" id="catalogEmptyState" hidden>
+            <strong>No matching products found.</strong>
+            <p>Try a shorter brand keyword or clear the A–Z filter to browse all product names.</p>
+            <button type="button" class="btn-outline" id="catalogResetAllBtn">Reset Filter</button>
+          </div>
+        </div>
+
+        <div class="catalog-pagination" id="catalogPagination"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer catalog-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <div class="brand-lockup footer-lockup">
+            <img src="assets/hero-emblem.png" alt="Green Pharma &amp; Surgicals emblem" class="brand-mark-img" width="44" height="44" />
+            <div class="brand-text">
+              <span class="brand-name">GREEN PHARMA &amp; SURGICALS</span>
+              <span class="brand-sub">EST. 1985 · 41 YEARS · RANCHI STOREFRONT</span>
+            </div>
+          </div>
+          <p class="footer-tagline">
+            Institutional pharmaceutical &amp; surgical supply directory serving clinics, pharmacies, and hospitals across Ranchi.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Catalogue Links</h4>
+          <ul>
+            <li><a href="index.html#hero-stage">Homepage Overview</a></li>
+            <li><a href="assets/Green-Pharma-Surgicals-Catalogue.pdf" download="Green-Pharma-Surgicals-Catalogue.pdf">Download Catalogue (PDF)</a></li>
+            <li><a href="https://maps.google.com/?q=Ayesha+Tower,+Dr.+Fatehullah+Road,+Main+Road,+Ranchi+834001" target="_blank" rel="noopener noreferrer">Get Storefront Directions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Ranchi Head Office &amp; Hub</h4>
+          <ul class="contact-list">
+            <li><strong>Address:</strong> 1st Floor, Ayesha Tower, Shop No. 105, Beside Dr. Fatehullah Masjid, Dr. Fatehullah Road, Main Road, Ranchi – 834001, Jharkhand</li>
+            <li><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/918789784560" target="_blank" rel="noopener noreferrer">+91 87897 84560</a></li>
+            <li><strong>Landline Desk:</strong> <a href="tel:+916512331357">+91 651 2331357</a></li>
+            <li><strong>Email:</strong> <a href="mailto:greenpharmaranchi@gmail.com">greenpharmaranchi@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Green Pharma &amp; Surgicals. Established 1985 (41 Years of Trust).</span>
+        <span>GSTIN: 20ADPPO8770P1ZQ · DL No: 136481 / 136482</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="catalog.js"></script>
+</body>
+</html>

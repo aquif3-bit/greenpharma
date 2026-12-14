@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 56" fill="none">
+  <rect width="180" height="56" rx="10" fill="#FFFFFF"/>
+  <rect x="14" y="14" width="28" height="28" rx="6" fill="#991B1B"/>
+  <circle cx="28" cy="28" r="8" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M28 22V34M22 28H34" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="48" y="33" font-family="Arial,sans-serif" font-weight="800" font-size="13.5" fill="#991B1B">J.B. CHEMICALS</text>
+</svg>
